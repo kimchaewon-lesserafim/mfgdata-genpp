@@ -1,0 +1,27 @@
+/dts-v1/;
+/ {
+    RIP_DATA {
+        SERIAL_NUMBER {
+            id = <0>;
+            type = "raw";
+            value = [00 01 02 03 04 05 06];
+            to_cipher;
+            cipher {
+                key_index = <0>;
+                algo = "aes";
+                mode = "cbc";
+            };
+        };
+        WAN_ADDR {
+            id = <1>;
+            type = "raw";
+            value = [00 01 02 03 04 05];
+            to_cipher;
+            cipher {
+                key_index = <1>;
+                algo = "aes";
+                mode = "cbc";
+            };
+        };
+    };
+};

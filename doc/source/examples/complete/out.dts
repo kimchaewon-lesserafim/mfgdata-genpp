@@ -1,0 +1,53 @@
+/dts-v1/;
+/ {
+    RIP_DATA {
+        SERIAL_NUMBER {
+            id = <0x00>;
+            type = "raw";
+            value = [42 43 4d 39 36 38 35 38 30 58 52 45 46];
+            signature = {
+                index = <0x10>;
+            };
+        };
+        WAN_ADDR {
+            id = <0x01>;
+            type = "raw";
+            value = <0x37413931 0x3144507a 0x53616567 0x65615a41 0x5a435857 0x61513d3d>;
+            cipher {
+                key_index = <0>;
+                key_name = "key-name-0";
+                format = "aes-256-cbc-base64";
+            };
+            signature = {
+                index = <0x10>;
+            };
+        };
+        SOME_SECRET {
+            id = <0x02>;
+            type = "raw";
+            value = <0x4d626943 0x38496c56 0x2b65674b 0x434f416d 0x705a684b 0x644f7453 0x65556678 0x46786645 0x646c4343 0x78736f57 0x5552773d>;
+            cipher {
+                key_index = <0>;
+                key_name = "key-name-0";
+                format = "aes-256-cbc-base64";
+            };
+            signature = {
+                index = <0x10>;
+            };
+        };
+        MANUFACTURER {
+            id = <0x03>;
+            type = "string";
+            value = "SoftAtHome";
+            signature = {
+                index = <0x10>;
+            };
+        };
+        Signature {
+            id = <0x10>;
+            algo = "sha256-pss";
+            type = "raw";
+            value = <0x52777954 0x31713054 0x59585670 0x41344772 0x6b366670 0x5a36345a 0x476a6645 0x42417473 0x35333033 0x49506e57 0x6e634159 0x4b56576f 0x542f6d35 0x70706471 0x41366231 0x48485169 0x626e444c 0x68657633 0x446e6451 0x2f56766a 0x38456834 0x302b6d59 0x795a3548 0x55314d76 0x5158655a 0x776d4e51 0x5a46476e 0x2b5a4c39 0x705a366f 0x5461324f 0x67512f6b 0x4d54514b 0x41376d2f 0x49535469 0x6b567866 0x46353351 0x576e3768 0x6468636d 0x76734339 0x4433345a 0x6b645747 0x736c395a 0x4136696e 0x64696458 0x37484d52 0x57512f59 0x4c4d6876 0x734f7532 0x6b354752 0x6b58654d 0x7a334642 0x3761434d 0x6f7a3033 0x4e656a49 0x6b4f6670 0x612b712f 0x3445304f 0x2f682f79 0x33564431 0x2b755467 0x3556784d 0x36753559 0x4a6e7550 0x6e6e764b 0x37555330 0x445a5a65 0x3971734c 0x51796339 0x32707a77 0x7071556b 0x5447716a 0x7253554d 0x4c726874 0x696e744f 0x4b385737 0x33474d53 0x34735333 0x59696f32 0x6d564b30 0x31755448 0x33504252 0x47767450 0x73736f61 0x4f624672 0x594b754a 0x30773d3d>;
+        };
+    };
+};

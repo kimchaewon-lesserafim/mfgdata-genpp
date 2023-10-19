@@ -1,0 +1,49 @@
+/dts-v1/;
+/ {
+    RIP_DATA {
+        SERIAL_NUMBER {
+            id = <0x00>;
+            type = "raw";
+            value = [42 43 4d 39 36 38 35 38 30 58 52 45 46];
+            signature = {
+                index = <0x10>;
+            };
+        };
+        WAN_ADDR {
+            id = <0x01>;
+            type = "raw";
+            value = [00 01 02 03 04 05];
+            signature = {
+                index = <0x10>;
+            };
+            to_cipher;
+            cipher {
+                key_index = <0>;
+                algo = "aes";
+                mode = "cbc";
+            };
+        };
+        SOME_SECRET {
+            id = <0x02>;
+            type = "string";
+            value = "I am some secret code";
+            signature = {
+                index = <0x10>;
+            };
+            to_cipher;
+            cipher {
+                key_index = <0>;
+                algo = "aes";
+                mode = "cbc";
+            };
+        };
+        MANUFACTURER {
+            id = <0x03>;
+            type = "string";
+            value = "SoftAtHome";
+            signature = {
+                index = <0x10>;
+            };
+        };
+    };
+};

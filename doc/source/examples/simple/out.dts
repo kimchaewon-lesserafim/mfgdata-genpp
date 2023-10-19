@@ -1,0 +1,10 @@
+/dts-v1/;
+/ {
+    RIP_DATA {
+        SERIAL_NUMBER {
+            id = <0x00>;
+            type = "raw";
+            value = [00 01 02 03 04 05 06];
+        };
+    };
+};

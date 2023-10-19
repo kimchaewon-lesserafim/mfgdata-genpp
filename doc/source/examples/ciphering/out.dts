@@ -1,0 +1,15 @@
+/dts-v1/;
+/ {
+    RIP_DATA {
+        SERIAL_NUMBER {
+            id = <0x00>;
+            type = "raw";
+            value = <0x33515861 0x50685575 0x52357374 0x6a453555 0x7a487153 0x6c513d3d>;
+            cipher {
+                key_index = <0>;
+                key_name = "key-name-0";
+                format = "aes-256-cbc-base64";
+            };
+        };
+    };
+};

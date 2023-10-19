@@ -1,0 +1,13 @@
+/dts-v1/;
+/ {
+    RIP_DATA {
+        SOME_TEXT {
+            id = <1>;
+            type = "string";
+            value = "Here is some secure text";
+            signature = {
+                index = <0x10>;
+            };
+        };
+    };
+};

@@ -1,0 +1,27 @@
+/dts-v1/;
+
+/ {
+
+	MFG_DATA {
+
+		SERIAL_NUMBER {
+			type = "raw";
+			value = <0x6d4a376b 0x3441346b 0x4c74736b 0x36307164 0x73673952 0x54773d3d>;
+
+			cipher {
+				key_index = <0x00>;
+				format = "aes-256-cbc-base64";
+			};
+		};
+
+		BASE_MAC_ADDRESS {
+			type = "raw";
+			value = <0x79346a59 0x3435692f 0x58684b46 0x4d502f51 0x72373442 0x61513d3d>;
+
+			cipher {
+				key_index = <0x00>;
+				format = "aes-256-cbc-base64";
+			};
+		};
+	};
+};

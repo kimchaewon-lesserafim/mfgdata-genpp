@@ -1,0 +1,26 @@
+/dts-v1/;
+/ {
+  MFG_DATA {
+    SERIAL_NUMBER {
+      value = "ALCLB30B1A03";
+      type = "string";
+      signature {
+        key_index = <0x10>;
+      };
+    };
+    BASE_MAC_ADDRESS {
+      value = [ 80 3E 48 C4 E3 90 ];
+      type = "raw";
+      signature {
+        key_index = <0x10>;
+      };
+    };
+    MANUFACTURER {
+      value = "ALCL";
+      type = "string";
+      signature {
+        key_index = <0x10>;
+      };
+    };
+  };
+};
