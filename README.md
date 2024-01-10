@@ -17,3 +17,26 @@ Commit description, put in whatever you wish.
 
 If your commit should not appear in changelog (version bump for instance),
 only put `!minor` in the commit title.
+
+## Documentation
+
+The genPP tool has some documentation that needs to be generated. this can be done with the following commands.
+
+### Create html docs
+```
+docker run -it --rm -v ./:/genpp python:3 /bin/bash
+pip install sphinx sphinx_rtd_theme
+cd genpp/doc
+sphinx-build source build
+```
+
+### Create pdf
+```
+docker run -it --rm -v ./:/genpp python:3 /bin/bash
+pip install sphinx sphinx_rtd_theme
+apt update && apt install -y texlive-latex-recommended texlive-fonts-recommended tex-gyre texlive-latex-extra latexmk
+cd genpp/doc
+sphinx-build -b latex source build
+cd build
+make
+```
